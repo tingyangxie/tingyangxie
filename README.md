@@ -1,18 +1,25 @@
+## Tingyang Xie
+
+I study computer science at Macau University of Science and Technology and research how to verify the work of AI coding agents.
+
+### Selected projects
+
+[**PointHereAr**](https://github.com/Karnes-ss/PointHereAr) · Browser-based AR assistance · [Live app](https://ar.tingyangxie.com)  
+Point to an object on someone else’s phone camera feed. I built the WebRTC signaling and audio/video streaming for up to three remote viewers.
+
+[**FoodShutter**](https://github.com/FoodShutter-Development-Team/FoodShutter) · iOS nutrition tracker · [Watch the demo](https://github.com/FoodShutter-Development-Team/FoodShutter#demo)  
+Take a meal photo to see a nutrition breakdown. I led a team of six and built the SwiftUI photo capture, upload, and analysis flow.
+
+[**FormulaEdge**](https://github.com/tingyangxie/FormulaEdge-Macau-2024) · Autonomous racing · 1st runner-up in Macau  
+I trained a ResNet-18 on 700 labeled track images to steer a 1:10 scale car on a Jetson Nano. [See the race footage](https://github.com/tingyangxie/FormulaEdge-Macau-2024#image-gallery)
+
 <img src="assets/header.svg" width="100%" alt="Tingyang Xie — building AI agents and checking they actually work">
-
-I got into computer science because right and wrong were decidable. Now I work on AI agents, where they often aren't: I build the tooling teams use to ship agents, and I study how to verify what those agents actually do.
-
-CS undergrad at Macau University of Science and Technology · Next: MS in CS, Fall 2027
 
 ### Now
 
 - Researching how to verify AI coding agents
 - Shipping [FoodShutter](https://github.com/FoodShutter-Development-Team/FoodShutter) to the App Store
 - Rebuilding tingyangxie.com
-
-### Selected work
-
-<a href="https://github.com/FoodShutter-Development-Team/FoodShutter"><img src="assets/card-foodshutter.svg" width="32%" alt="FoodShutter — snap a meal, get its nutrition breakdown. iOS, SwiftUI."></a> <a href="https://github.com/tingyangxie/FormulaEdge-Macau-2024"><img src="assets/card-formulaedge.svg" width="32%" alt="FormulaEdge — self-driving RC car on a Jetson Nano. PyTorch, Jetson."></a> <a href="https://github.com/tingyangxie/launch-tracker"><img src="assets/card-launch-tracker.svg" width="32%" alt="Launch Tracker — interactive product release calendar. Next.js, Supabase."></a>
 
 ### Experience
 
